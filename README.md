@@ -1,4 +1,4 @@
-# Hello! I'm Yuna
+# Hello! I'm Yuna Aoki（青木結菜）
 
 I'm a Fullstack Developer based in Fukuoka, Japan.
 
