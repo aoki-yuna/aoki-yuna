@@ -16,7 +16,7 @@
 
 ## About
 
-Hi, I'm Yuko, a developer from Indonesia. I build Discord and Telegram bots, REST APIs, automation tools, and the occasional Android app. Most of my work lives in TypeScript and Python, and I care about software that actually runs well in production, not just in a demo.
+Hi, I'm Yuko, a developer based in Fukuoka, Japan. I build Discord and Telegram bots, REST APIs, automation tools, and the occasional Android app. Most of my work lives in TypeScript and Python, and I care about software that actually runs well in production, not just in a demo.
 
 - 🔭 Currently building: music bots, API services, and agent tooling
 - 🌱 Currently learning: deeper TypeScript, Kotlin, and systems design
