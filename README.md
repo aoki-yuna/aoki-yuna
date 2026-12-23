@@ -9,7 +9,7 @@
 </a>
 
 > [!TIP]  
-> 福岡在住の開発者です。Discord / Telegram ボット、REST API、自動化ツールを作っています。  
+> 結菜（Yuna）です。福岡在住の開発者です。Discord / Telegram ボット、REST API、自動化ツールを作っています。  
 > Developer based in Fukuoka, Japan — Discord / Telegram bots, REST APIs, and automation tools.
 
 #### 使用している言語とフレームワーク Languages & Frameworks I use
