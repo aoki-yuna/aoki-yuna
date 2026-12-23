@@ -1,66 +1,63 @@
 <div align="center">
 
-<img src="https://avatars.githubusercontent.com/u/89921736?v=4" width="140" alt="Yuko Sora" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1512,45:1a1b27,75:23404d,100:5ecfa5&height=220&section=header&text=Yuko%20Sora&fontSize=64&fontColor=ffffff&animation=fadeIn&desc=Developer%20based%20in%20Fukuoka%2C%20Japan&descSize=18&descAlignY=62" width="100%" alt="Yuko Sora — developer based in Fukuoka, Japan" />
 
-# Yuko Sora
+<a href="https://github.com/DreamLikeAmonster">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2600&pause=900&color=5ECFA5&center=true&vCenter=true&width=640&lines=Discord+%26+Telegram+bots;REST+APIs+%26+automation;TypeScript+%C2%B7+Python+%C2%B7+Kotlin;Anime%2C+light+novels%2C+and+code" alt="Discord and Telegram bots, REST APIs and automation, TypeScript, Python, Kotlin" />
+</a>
 
-**Developer building bots, APIs, and small tools for the web**
-
-[![Website](https://img.shields.io/badge/yukify.xyz-1a1b27?style=flat-square&logo=googlechrome&logoColor=white)](https://yukify.xyz)
 [![Discord](https://img.shields.io/badge/Discord-1a1b27?style=flat-square&logo=discord&logoColor=white)](https://discord.com/users/918872621892911164)
 [![GitHub](https://img.shields.io/badge/DreamLikeAmonster-1a1b27?style=flat-square&logo=github&logoColor=white)](https://github.com/DreamLikeAmonster)
+![Profile views](https://komarev.com/ghpvc/?username=DreamLikeAmonster&label=Profile%20views&color=5ecfa5&style=flat-square)
+
+<img src="assets/si-banner.jpg" width="100%" alt="Si — original character art from my Discord music bot project" />
 
 </div>
 
----
+## こんにちは、Yuko です
 
-## About
+Hi, I'm **Yuko Sora**, a developer based in **Fukuoka, Japan**. I build Discord and Telegram bots, REST APIs, automation tools, and the occasional Android app — mostly in TypeScript and Python, with a soft spot for anime-coded aesthetics and software that actually holds up in production.
 
-Hi, I'm Yuko, a developer based in Fukuoka, Japan. I build Discord and Telegram bots, REST APIs, automation tools, and the occasional Android app. Most of my work lives in TypeScript and Python, and I care about software that actually runs well in production, not just in a demo.
-
-- 🔭 Currently building: music bots, API services, and agent tooling
-- 🌱 Currently learning: deeper TypeScript, Kotlin, and systems design
-- 🎌 Off the keyboard: anime, light novels, and games
+- 🔭 **Currently building:** music bots, API services, and agent tooling
+- 🌱 **Currently learning:** deeper TypeScript, Kotlin, and systems design
+- 🎧 **Off the keyboard:** anime, light novels, and games
+- 📍 **Base:** Fukuoka, Japan (UTC+9)
 
 ## Selected work
 
 | Project | What it is |
 | --- | --- |
-| **Si** | A Discord music bot with a local audio engine: gapless playback, crossfade, EQ, and lyrics, no external music APIs required |
+| **Si** | A Discord music bot with a local audio engine — gapless playback, crossfade, EQ, and lyrics, no external music APIs required |
 | **Violet** | A long-running Discord bot project in TypeScript |
 | **Yukonime** | An anime streaming web app and API |
 | **Airi** | A personal AI agent running on my own server infrastructure |
 | [**hoyolab-auto-daily**](https://github.com/DreamLikeAmonster/hoyolab-auto-daily) | Free HoYoLAB daily check-in automation via GitHub Actions |
 | [**IG-UNFOLLOW**](https://github.com/DreamLikeAmonster/IG-UNFOLLOW) | A small Python utility for Instagram follow management |
 
-## Stack
+## Tech stack
 
-**Languages**
+<div align="center">
 
-![TypeScript](https://img.shields.io/badge/TypeScript-1a1b27?style=flat-square&logo=typescript&logoColor=3178C6)
-![JavaScript](https://img.shields.io/badge/JavaScript-1a1b27?style=flat-square&logo=javascript&logoColor=F7DF1E)
-![Python](https://img.shields.io/badge/Python-1a1b27?style=flat-square&logo=python&logoColor=3776AB)
-![Kotlin](https://img.shields.io/badge/Kotlin-1a1b27?style=flat-square&logo=kotlin&logoColor=7F52FF)
-![HTML5](https://img.shields.io/badge/HTML5-1a1b27?style=flat-square&logo=html5&logoColor=E34F26)
+<img src="https://skillicons.dev/icons?i=ts,js,py,kotlin,bun,nodejs,react,nextjs,android,mongodb,ubuntu,vercel,git&theme=dark" alt="TypeScript, JavaScript, Python, Kotlin, Bun, Node.js, React, Next.js, Android, MongoDB, Ubuntu, Vercel, Git" />
 
-**Frameworks & runtimes**
+**TypeScript · JavaScript · Python · Kotlin · Bun · Node.js · React · Next.js · Android · MongoDB · Ubuntu · Vercel · Git**
 
-![Bun](https://img.shields.io/badge/Bun-1a1b27?style=flat-square&logo=bun&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-1a1b27?style=flat-square&logo=nodedotjs&logoColor=5FA04E)
-![React](https://img.shields.io/badge/React-1a1b27?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-1a1b27?style=flat-square&logo=nextdotjs&logoColor=white)
-![discord.js](https://img.shields.io/badge/discord.js-1a1b27?style=flat-square&logo=discord&logoColor=5865F2)
-![Android](https://img.shields.io/badge/Android-1a1b27?style=flat-square&logo=android&logoColor=3DDC84)
+</div>
 
-**Tools & platforms**
+## GitHub activity
 
-![MongoDB](https://img.shields.io/badge/MongoDB-1a1b27?style=flat-square&logo=mongodb&logoColor=47A248)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-1a1b27?style=flat-square&logo=ubuntu&logoColor=E95420)
-![Vercel](https://img.shields.io/badge/Vercel-1a1b27?style=flat-square&logo=vercel&logoColor=white)
-![Git](https://img.shields.io/badge/Git-1a1b27?style=flat-square&logo=git&logoColor=F05032)
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=DreamLikeAmonster&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&hide=stars,prs,issues,contribs&hide_rank=true" alt="Yuko Sora's GitHub stats" />
+
+</div>
 
 ---
 
 <div align="center">
+
 <sub>「 夢みたいに、少しずつ。」 — little by little, like a dream.</sub>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5ecfa5,55:23404d,100:0d1512&height=90&section=footer" width="100%" alt="" />
+
 </div>
