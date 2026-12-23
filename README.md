@@ -10,9 +10,3 @@
 #### 公開プロジェクト Public projects shared
 
 > Full list open sourced in https://github.com/DreamLikeAmonster?tab=repositories
-
-#### 注目のプロジェクト Highlights
-
-|Projects|Stars|Forks|
-|:---|:---|:---|
-|[IG-UNFOLLOW](https://github.com/DreamLikeAmonster/IG-UNFOLLOW): 🐍 A simple Python script for automatically unfollowing Instagram users who do not follow you back. | ![Stars](https://img.shields.io/github/stars/DreamLikeAmonster/IG-UNFOLLOW?style=flat-square&labelColor=343b41) | ![Forks](https://img.shields.io/github/forks/DreamLikeAmonster/IG-UNFOLLOW?style=flat-square&labelColor=343b41) |
