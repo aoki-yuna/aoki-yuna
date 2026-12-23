@@ -1,4 +1,4 @@
-#### こんにちは Hello 🐱
+#### Hello, I'm Yuna 結菜 🐱
 
 <a href="#stats" align="center">
   <picture>
@@ -8,20 +8,19 @@
   </picture>
 </a>
 
-> [!TIP]  
-> 結菜（Yuna）です。福岡在住の開発者です。Discord / Telegram ボット、REST API、自動化ツールを作っています。  
-> Developer based in Fukuoka, Japan — Discord / Telegram bots, REST APIs, and automation tools.
+> [!TIP]
+> Developer based in Fukuoka, Japan. I build Discord / Telegram bots, REST APIs, and automation tools, mostly in TypeScript and Python.
 
-#### 使用している言語とフレームワーク Languages & Frameworks I use
+#### Languages & Frameworks I use
 
 ![Languages & Frameworks I use](https://skillicons.dev/icons?i=ts,js,py,kotlin,nodejs,react,nextjs,androidstudio,mongodb,ubuntu,git,github,vscode)
 
-#### 公開プロジェクト Public projects shared
+#### Public projects shared
 
-> 公開リポジトリ一覧はこちらです。Full list: https://github.com/DreamLikeAmonster?tab=repositories
+> Full list: https://github.com/DreamLikeAmonster?tab=repositories
 
-#### 注目のプロジェクト Highlights
+#### Highlights
 
 | Project | Description | Stars | Forks |
 | --- | --- | --- | --- |
-| [music-link-resolver](https://github.com/DreamLikeAmonster/music-link-resolver) | Spotify / SoundCloud / Deezer / Apple Music の楽曲リンクを、APIキーなしで再生可能な YouTube 動画に解決する TypeScript ライブラリ + CLI。 | ![Stars](https://img.shields.io/github/stars/DreamLikeAmonster/music-link-resolver?style=flat-square&labelColor=343b41) | ![Forks](https://img.shields.io/github/forks/DreamLikeAmonster/music-link-resolver?style=flat-square&labelColor=343b41) |
+| [music-link-resolver](https://github.com/DreamLikeAmonster/music-link-resolver) | TypeScript library + CLI that resolves Spotify / SoundCloud / Deezer / Apple Music track links to playable YouTube matches, no API key required. | ![Stars](https://img.shields.io/github/stars/DreamLikeAmonster/music-link-resolver?style=flat-square&labelColor=343b41) | ![Forks](https://img.shields.io/github/forks/DreamLikeAmonster/music-link-resolver?style=flat-square&labelColor=343b41) |
