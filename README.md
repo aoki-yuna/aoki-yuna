@@ -25,15 +25,10 @@
 
 > Full list open sourced in https://github.com/DreamLikeAmonster?tab=repositories
 
-| Si | Ink dragon | Garden |
-| --- | --- | --- |
-| ![](https://raw.githubusercontent.com/DreamLikeAmonster/DreamLikeAmonster/main/banner/banner1.jpg) | ![](https://raw.githubusercontent.com/DreamLikeAmonster/DreamLikeAmonster/main/banner/banner2.jpg) | ![](https://raw.githubusercontent.com/DreamLikeAmonster/DreamLikeAmonster/main/banner/banner3.jpg) |
-
 #### 注目のプロジェクト Highlights
 
 |Projects|Stars|Forks|
 |:---|:---|:---|
-|Si: 🎧 A Discord music bot with a local audio engine — gapless playback, crossfade, EQ, and lyrics, no external music APIs required. | — | — |
 |Violet: 🌸 A long-running Discord bot project built with TypeScript. | — | — |
 |Yukonime: 📺 An anime streaming web app and API. | — | — |
 |Airi: 🤖 A personal AI agent running on my own server infrastructure. | — | — |
