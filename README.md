@@ -10,3 +10,9 @@
 #### 公開プロジェクト Public projects shared
 
 > Full list open sourced in https://github.com/DreamLikeAmonster?tab=repositories
+
+#### 注目のプロジェクト Highlights
+
+| Project | Description | Stars | Forks |
+| --- | --- | --- | --- |
+| [music-link-resolver](https://github.com/DreamLikeAmonster/music-link-resolver) | Resolve Spotify, SoundCloud, Deezer, and Apple Music track links to a playable YouTube match — no API key required. TypeScript library + CLI. | ![Stars](https://img.shields.io/github/stars/DreamLikeAmonster/music-link-resolver?style=flat-square&labelColor=343b41) | ![Forks](https://img.shields.io/github/forks/DreamLikeAmonster/music-link-resolver?style=flat-square&labelColor=343b41) |
