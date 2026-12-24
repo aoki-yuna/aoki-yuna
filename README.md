@@ -1,8 +1,22 @@
-# Hello! I'm Yuna Aoki
-I'm working as a Fullstack Developer in Fukuoka, Japan.   
-I'm Developing web applications and open source tools like [music-link-resolver](https://github.com/aoki-yuna/music-link-resolver), and contributing to [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading). Currently building [Notely](https://github.com/aoki-yuna/notely), an offline-first Markdown notes app for Android, and its [Rust companion CLI](https://github.com/aoki-yuna/notely-cli).
-I like TypeScript, React, Node.js, Python, Kotlin, Rust, and more...
+# Yuna Aoki
 
+Fullstack developer based in Fukuoka, Japan. I build web applications, Android apps, and developer tools — and contribute to open source, including the Linux kernel.
 
-[![Anurag's github stats](https://github-readme-stats.vercel.app/api?username=aoki-yuna)](https://github.com/aoki-yuna)![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=aoki-yuna&layout=compact)
-![trophy](https://trophy.ryglcloud.net/?username=aoki-yuna)
+## Currently building
+
+- **[Notely](https://github.com/aoki-yuna/notely)** — offline-first Markdown notes for Android (Kotlin, Jetpack Compose)
+- **[notely-cli](https://github.com/aoki-yuna/notely-cli)** — Rust companion CLI to search, edit, and export Notely notes from the terminal
+- **[music-link-resolver](https://github.com/aoki-yuna/music-link-resolver)** — TypeScript library and CLI that resolves Spotify, SoundCloud, Deezer, and Apple Music links to playable YouTube matches, no API key required
+
+## Open source
+
+- **Linux kernel** — patches submitted to the staging/greybus and media subsystems, including converting greybus light sysfs handlers to `sysfs_emit()` ([fork branches](https://github.com/aoki-yuna/linux/branches))
+- **[unjs/ufo](https://github.com/unjs/ufo/pull/458)** — preserve query and fragment in `cleanDoubleSlashes`
+- **[neverthrow](https://github.com/supermacro/neverthrow/pull/701)** — declare `asyncAndThrough` on the `IResult` interface
+- Contributor to **[Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)**
+
+## Stack
+
+TypeScript · React · Node.js · Python · Kotlin · Rust · C
+
+[![GitHub stats](https://github-readme-stats.vercel.app/api?username=aoki-yuna&show_icons=true&hide_border=true)](https://github.com/aoki-yuna)
