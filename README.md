@@ -10,11 +10,7 @@ Fullstack developer based in Fukuoka, Japan. I build web applications, Android a
 
 ## Open source
 
-- **Linux kernel** — patches submitted to the staging/greybus and media subsystems, including converting greybus light sysfs handlers to `sysfs_emit()` ([fork branches](https://github.com/aoki-yuna/linux/branches))
-- **[unjs/ufo](https://github.com/unjs/ufo/pull/458)** — preserve query and fragment in `cleanDoubleSlashes`
-- **[neverthrow](https://github.com/supermacro/neverthrow/pull/701)** — declare `asyncAndThrough` on the `IResult` interface
-- **[Poetry](https://github.com/python-poetry/poetry/pull/11396)** — cap virtualenv to keep Python 3.9 environments working
-- Contributor to **[Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)**
+[Linux kernel](https://github.com/aoki-yuna/linux) · [Poetry](https://github.com/python-poetry/poetry) · [unjs/ufo](https://github.com/unjs/ufo) · [neverthrow](https://github.com/supermacro/neverthrow) · [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)
 
 ## Stack
 
