@@ -10,7 +10,7 @@ Fullstack developer based in Fukuoka, Japan. I build web applications, Android a
 
 ## Open source
 
-[Linux kernel](https://github.com/aoki-yuna/linux) · [Poetry](https://github.com/python-poetry/poetry) · [unjs/ufo](https://github.com/unjs/ufo) · [neverthrow](https://github.com/supermacro/neverthrow) · [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)
+[Linux kernel](https://github.com/aoki-yuna/linux) · [Poetry](https://github.com/python-poetry/poetry) · [unjs/ufo](https://github.com/unjs/ufo) · [neverthrow](https://github.com/supermacro/neverthrow) · [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) · [Mochy-Music](https://github.com/realidkroo/Mochy-Music)
 
 ## Stack
 
