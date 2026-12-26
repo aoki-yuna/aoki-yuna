@@ -2,6 +2,8 @@
 
 Fullstack developer based in Fukuoka, Japan. I build web applications, Android apps, and developer tools — and contribute to open source, including the Linux kernel.
 
+**Portfolio:** [aokiyuna.devs.dev](https://aokiyuna.devs.dev)
+
 ## Currently building
 
 - **[Notely](https://github.com/aoki-yuna/notely)** — offline-first Markdown notes for Android (Kotlin, Jetpack Compose)
@@ -16,4 +18,4 @@ Fullstack developer based in Fukuoka, Japan. I build web applications, Android a
 
 TypeScript · React · Node.js · Python · Kotlin · Rust · C
 
-[![GitHub stats](https://github-readme-stats.vercel.app/api?username=aoki-yuna&show_icons=true&hide_border=true)](https://github.com/aoki-yuna)
+[![Followers](https://img.shields.io/github/followers/aoki-yuna?style=flat-square&label=Followers)](https://github.com/aoki-yuna)
