@@ -16,6 +16,8 @@ Fullstack developer based in Fukuoka, Japan. I build web applications, Android a
 
 ## Stack
 
-TypeScript · React · Node.js · Python · Kotlin · Rust · C
+![Languages](https://skillicons.dev/icons?i=ts,js,py,kt,rs,c,cpp,go,java,php,cs,rb,swift,html,css,bash&perline=8)
+
+![Frameworks and tools](https://skillicons.dev/icons?i=react,nextjs,vue,nodejs,express,postgres,mysql,mongodb,redis,docker,linux,git,androidstudio,vscode&perline=7)
 
 [![Followers](https://img.shields.io/github/followers/aoki-yuna?style=flat-square&label=Followers)](https://github.com/aoki-yuna)
