@@ -15,7 +15,7 @@ Fullstack developer based in Fukuoka, Japan. I build web applications, Android a
 
 ## Stack
 
-![Languages](https://skillicons.dev/icons?i=ts,js,py,kt,rs,c,cpp,go,java,php,cs,rb,swift,html,css,bash&perline=8)
+![Languages](https://skillicons.dev/icons?i=ts,js,py,kotlin,rust,c,cpp,go,java,php,cs,ruby,swift,html,css,bash&perline=8)
 
 ![Frameworks and tools](https://skillicons.dev/icons?i=react,nextjs,vue,nodejs,express,postgres,mysql,mongodb,redis,docker,linux,git,androidstudio,vscode&perline=7)
 
