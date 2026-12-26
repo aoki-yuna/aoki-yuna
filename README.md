@@ -20,4 +20,6 @@ Fullstack developer based in Fukuoka, Japan. I build web applications, Android a
 
 ![Frameworks and tools](https://skillicons.dev/icons?i=react,nextjs,vue,nodejs,express,postgres,mysql,mongodb,redis,docker,linux,git,androidstudio,vscode&perline=7)
 
-[![Followers](https://img.shields.io/github/followers/aoki-yuna?style=flat-square&label=Followers)](https://github.com/aoki-yuna)
+## GitHub stats
+
+![GitHub stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=aoki-yuna&theme=default)
