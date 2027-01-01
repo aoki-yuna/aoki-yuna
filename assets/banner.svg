@@ -1,12 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
-<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#231d2d"/><stop offset=".55" stop-color="#3a2b45"/><stop offset="1" stop-color="#6b4a63"/></linearGradient></defs>
-<rect width="1200" height="300" fill="url(#g)"/>
-<circle cx="1020" cy="70" r="42" fill="#f6e7d8" opacity=".9"/>
-<g fill="#f4a7b9" opacity=".85">
-<path d="M120 60 q18-24 36 0 q-18 14-36 0"/><path d="M210 110 q14-20 30 0 q-15 12-30 0"/>
-<path d="M880 150 q16-22 34 0 q-17 13-34 0"/><path d="M960 210 q13-18 28 0 q-14 11-28 0"/>
-<path d="M150 220 q13-18 28 0 q-14 11-28 0"/><path d="M760 60 q12-16 26 0 q-13 10-26 0"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1d1826"/><stop offset=".5" stop-color="#33253f"/><stop offset="1" stop-color="#5c3d55"/></linearGradient>
+<radialGradient id="moon" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fdf6ec"/><stop offset="1" stop-color="#e8cfae"/></radialGradient>
+</defs>
+<rect width="1200" height="320" fill="url(#g)"/>
+<circle cx="1035" cy="72" r="40" fill="url(#moon)"/>
+<circle cx="1035" cy="72" r="58" fill="none" stroke="#f4a7b9" stroke-opacity=".35"/>
+<g fill="#f4a7b9">
+<path d="M0 0 q16-22 34 0 q-17 13-34 0"><animateTransform attributeName="transform" type="translate" values="110 40;150 120;120 210" dur="9s" repeatCount="indefinite"/><animate attributeName="opacity" values=".9;.5;.9" dur="9s" repeatCount="indefinite"/></path>
+<path d="M0 0 q13-18 28 0 q-14 11-28 0"><animateTransform attributeName="transform" type="translate" values="250 20;215 110;255 200" dur="11s" repeatCount="indefinite"/></path>
+<path d="M0 0 q15-20 32 0 q-16 12-32 0"><animateTransform attributeName="transform" type="translate" values="850 30;890 130;855 230" dur="10s" repeatCount="indefinite"/></path>
+<path d="M0 0 q12-16 26 0 q-13 10-26 0"><animateTransform attributeName="transform" type="translate" values="960 180;925 250;965 300" dur="8s" repeatCount="indefinite"/></path>
+<path d="M0 0 q12-16 26 0 q-13 10-26 0"><animateTransform attributeName="transform" type="translate" values="140 240;180 285;145 315" dur="7s" repeatCount="indefinite"/></path>
 </g>
-<text x="600" y="140" text-anchor="middle" font-family="Georgia,serif" font-size="54" fill="#fdf6ec">Yuna Aoki</text>
-<text x="600" y="185" text-anchor="middle" font-family="Georgia,serif" font-size="24" fill="#f4a7b9">青木結菜</text>
+<text x="600" y="148" text-anchor="middle" font-family="Georgia,serif" font-size="58" fill="#fdf6ec">Yuna Aoki</text>
+<text x="600" y="192" text-anchor="middle" font-family="Georgia,serif" font-size="25" fill="#f4a7b9">青木結菜</text>
+<text x="600" y="232" text-anchor="middle" font-family="Verdana,sans-serif" font-size="16" letter-spacing="3" fill="#d8c8e2">BUILDING QUIET TOOLS, IN THE OPEN</text>
 </svg>

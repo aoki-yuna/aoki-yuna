@@ -6,7 +6,7 @@
 
 ### Yuna Aoki
 
-*Fullstack developer*
+*Fullstack developer. I build web applications, Android apps, and developer tools, and contribute to open source.*
 
 [![GitHub](https://img.shields.io/badge/GitHub-aoki--yuna-f4a7b9?style=flat-square&logo=github&logoColor=2a2233)](https://github.com/aoki-yuna)
 
@@ -21,13 +21,27 @@
 
 ![divider](assets/divider.svg)
 
-[![Notely](https://img.shields.io/badge/Notely-Android_Notes-f4a7b9?style=for-the-badge&labelColor=231d2d)](https://github.com/aoki-yuna/notely)
-[![notely-cli](https://img.shields.io/badge/notely--cli-Rust_Companion-d8b4e2?style=for-the-badge&labelColor=231d2d)](https://github.com/aoki-yuna/notely-cli)
-[![music-link-resolver](https://img.shields.io/badge/music--link--resolver-TypeScript_Library-f6c1a8?style=for-the-badge&labelColor=231d2d)](https://github.com/aoki-yuna/music-link-resolver)
+</div>
+
+## Currently building
+
+- **[Notely](https://github.com/aoki-yuna/notely)** — offline-first Markdown notes for Android, built with Kotlin and Jetpack Compose.
+- **[notely-cli](https://github.com/aoki-yuna/notely-cli)** — Rust companion CLI to search, edit, and export Notely notes from the terminal.
+- **[music-link-resolver](https://github.com/aoki-yuna/music-link-resolver)** — TypeScript library and CLI that resolves Spotify, SoundCloud, Deezer, and Apple Music links to playable YouTube matches, no API key required.
+
+## Open source
+
+Contributing to [Poetry](https://github.com/python-poetry/poetry), [unjs/ufo](https://github.com/unjs/ufo), [neverthrow](https://github.com/supermacro/neverthrow), [Mochy-Music](https://github.com/realidkroo/Mochy-Music), and the [Linux kernel](https://github.com/aoki-yuna/linux).
+
+<div align="center">
+
+![divider](assets/divider.svg)
 
 ![GitHub stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=aoki-yuna&theme=default)
 ![Top languages](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=aoki-yuna&theme=default)
 
 ![divider](assets/divider.svg)
+
+*Small tools, made carefully.*
 
 </div>
