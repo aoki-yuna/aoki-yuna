@@ -1,23 +1,33 @@
-# Yuna Aoki
+<div align="center">
 
-Fullstack developer based in Fukuoka, Japan. I build web applications, Android apps, and developer tools — and contribute to open source, including the Linux kernel.
+![Yuna Aoki banner](assets/banner.svg)
 
-## Currently building
+![divider](assets/divider.svg)
 
-- **[Notely](https://github.com/aoki-yuna/notely)** — offline-first Markdown notes for Android (Kotlin, Jetpack Compose)
-- **[notely-cli](https://github.com/aoki-yuna/notely-cli)** — Rust companion CLI to search, edit, and export Notely notes from the terminal
-- **[music-link-resolver](https://github.com/aoki-yuna/music-link-resolver)** — TypeScript library and CLI that resolves Spotify, SoundCloud, Deezer, and Apple Music links to playable YouTube matches, no API key required
+### Yuna Aoki
 
-## Open source
+*Fullstack developer*
 
-[Linux kernel](https://github.com/aoki-yuna/linux) · [Poetry](https://github.com/python-poetry/poetry) · [unjs/ufo](https://github.com/unjs/ufo) · [neverthrow](https://github.com/supermacro/neverthrow) · [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) · [Mochy-Music](https://github.com/realidkroo/Mochy-Music)
+[![GitHub](https://img.shields.io/badge/GitHub-aoki--yuna-f4a7b9?style=flat-square&logo=github&logoColor=2a2233)](https://github.com/aoki-yuna)
 
-## Stack
+![TypeScript](https://img.shields.io/badge/TypeScript-2a2233?style=flat-square&logo=typescript&logoColor=f4a7b9)
+![Kotlin](https://img.shields.io/badge/Kotlin-2a2233?style=flat-square&logo=kotlin&logoColor=d8b4e2)
+![Rust](https://img.shields.io/badge/Rust-2a2233?style=flat-square&logo=rust&logoColor=f6c1a8)
+![React](https://img.shields.io/badge/React-2a2233?style=flat-square&logo=react&logoColor=f7c8d4)
+![Node.js](https://img.shields.io/badge/Node.js-2a2233?style=flat-square&logo=nodedotjs&logoColor=d8b4e2)
+![Python](https://img.shields.io/badge/Python-2a2233?style=flat-square&logo=python&logoColor=f7c8d4)
+![Android](https://img.shields.io/badge/Android-2a2233?style=flat-square&logo=android&logoColor=c8b6e2)
+![Linux](https://img.shields.io/badge/Linux-2a2233?style=flat-square&logo=linux&logoColor=f6c1a8)
 
-![Languages](https://skillicons.dev/icons?i=ts,js,py,kotlin,rust,c,cpp,go,java,php,cs,ruby,swift,html,css,bash&perline=8)
+![divider](assets/divider.svg)
 
-![Frameworks and tools](https://skillicons.dev/icons?i=react,nextjs,vue,nodejs,express,postgres,mysql,mongodb,redis,docker,linux,git,androidstudio,vscode&perline=7)
-
-## GitHub stats
+[![Notely](https://img.shields.io/badge/Notely-Android_Notes-f4a7b9?style=for-the-badge&labelColor=231d2d)](https://github.com/aoki-yuna/notely)
+[![notely-cli](https://img.shields.io/badge/notely--cli-Rust_Companion-d8b4e2?style=for-the-badge&labelColor=231d2d)](https://github.com/aoki-yuna/notely-cli)
+[![music-link-resolver](https://img.shields.io/badge/music--link--resolver-TypeScript_Library-f6c1a8?style=for-the-badge&labelColor=231d2d)](https://github.com/aoki-yuna/music-link-resolver)
 
 ![GitHub stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=aoki-yuna&theme=default)
+![Top languages](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=aoki-yuna&theme=default)
+
+![divider](assets/divider.svg)
+
+</div>
