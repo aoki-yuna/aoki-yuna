@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="90" viewBox="0 0 960 90" fill="none">
+  <defs>
+    <linearGradient id="wave1" x1="0" y1="0" x2="960" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f4a7b9" stop-opacity="0.32"/>
+      <stop offset="50%" stop-color="#c8b6e2" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#f6c1a8" stop-opacity="0.32"/>
+    </linearGradient>
+    <linearGradient id="wave2" x1="960" y1="0" x2="0" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#e89eb8" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#d8b4e2" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#f7c8d4" stop-opacity="0.45"/>
+    </linearGradient>
+  </defs>
+  <path d="M0 44 C180 12, 340 76, 520 40 C700 4, 840 62, 960 36 L960 90 L0 90 Z" fill="url(#wave1)"/>
+  <path d="M0 58 C220 82, 390 22, 580 56 C740 84, 870 38, 960 52 L960 90 L0 90 Z" fill="url(#wave2)"/>
+  <circle cx="142" cy="30" r="2.2" fill="#f7c8d4" opacity="0.8"/>
+  <circle cx="468" cy="24" r="1.8" fill="#f4a7b9" opacity="0.75"/>
+  <circle cx="774" cy="28" r="2.4" fill="#f6c1a8" opacity="0.7"/>
+  <circle cx="888" cy="40" r="1.6" fill="#f7c8d4" opacity="0.65"/>
+</svg>

@@ -37,11 +37,15 @@ Contributing to [Poetry](https://github.com/python-poetry/poetry), [unjs/ufo](ht
 
 ![divider](assets/divider.svg)
 
-![GitHub stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=aoki-yuna&theme=default)
-![Top languages](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=aoki-yuna&theme=default)
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=aoki-yuna&show_icons=true&hide_border=false&bg_color=221d2d&title_color=f4a7b9&text_color=e8dff0&icon_color=d8b4e2&border_color=f4a7b9)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=aoki-yuna&layout=compact&hide_border=false&bg_color=221d2d&title_color=f6c1a8&text_color=e8dff0&border_color=d8b4e2)
+
+![Contribution calendar](https://ghchart.rshah.org/f4a7b9/aoki-yuna)
 
 ![divider](assets/divider.svg)
 
 *Small tools, made carefully.*
+
+![footer](assets/footer.svg)
 
 </div>
