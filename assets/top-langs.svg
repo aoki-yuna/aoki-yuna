@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="170" viewBox="0 0 420 170" fill="none">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="420" y2="170" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#221d2d"/>
+      <stop offset="100%" stop-color="#1a1724"/>
+    </linearGradient>
+    <linearGradient id="border2" x1="0" y1="0" x2="420" y2="170" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#d8b4e2" stop-opacity="0.5"/>
+      <stop offset="50%" stop-color="#f4a7b9" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#f6c1a8" stop-opacity="0.5"/>
+    </linearGradient>
+    <linearGradient id="titleGrad2" x1="0" y1="0" x2="220" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f6c1a8"/>
+      <stop offset="100%" stop-color="#f4a7b9"/>
+    </linearGradient>
+    <clipPath id="barClip">
+      <rect x="24" y="62" width="372" height="10" rx="5"/>
+    </clipPath>
+  </defs>
+  <rect x="0.75" y="0.75" width="418.5" height="168.5" rx="12" fill="url(#bg2)" stroke="url(#border2)" stroke-width="1.2"/>
+  <text x="24" y="34" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="14" font-weight="600" fill="url(#titleGrad2)">Top Languages</text>
+  <line x1="24" y1="46" x2="396" y2="46" stroke="#d8b4e2" stroke-opacity="0.18" stroke-width="1"/>
+  <g clip-path="url(#barClip)">
+    <rect x="24.00" y="62" width="231.36" height="10" fill="#f4a7b9"/><rect x="254.86" y="62" width="63.06" height="10" fill="#d8b4e2"/><rect x="317.41" y="62" width="36.30" height="10" fill="#f6c1a8"/><rect x="353.22" y="62" width="18.56" height="10" fill="#f7c8d4"/><rect x="371.28" y="62" width="17.16" height="10" fill="#c8b6e2"/><rect x="387.94" y="62" width="8.56" height="10" fill="#e89eb8"/>
+  </g>
+  <circle cx="29" cy="92" r="4.5" fill="#f4a7b9"/><text x="40" y="96" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" fill="#eadbe4">Rust</text><text x="192" y="96" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" fill="#cbbcd1" text-anchor="end">16.7%</text><circle cx="224" cy="92" r="4.5" fill="#d8b4e2"/><text x="235" y="96" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" fill="#eadbe4">Python</text><text x="387" y="96" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" fill="#cbbcd1" text-anchor="end">16.7%</text><circle cx="29" cy="116" r="4.5" fill="#f6c1a8"/><text x="40" y="120" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" fill="#eadbe4">TypeScript</text><text x="192" y="120" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" fill="#cbbcd1" text-anchor="end">16.7%</text><circle cx="224" cy="116" r="4.5" fill="#f7c8d4"/><text x="235" y="120" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" fill="#eadbe4">Kotlin</text><text x="387" y="120" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" fill="#cbbcd1" text-anchor="end">16.7%</text><circle cx="29" cy="140" r="4.5" fill="#c8b6e2"/><text x="40" y="144" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" fill="#eadbe4">JavaScript</text><text x="192" y="144" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" fill="#cbbcd1" text-anchor="end">16.7%</text><circle cx="224" cy="140" r="4.5" fill="#e89eb8"/><text x="235" y="144" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" fill="#eadbe4">HTML</text><text x="387" y="144" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" fill="#cbbcd1" text-anchor="end">16.7%</text>
+</svg>
